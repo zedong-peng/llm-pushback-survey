@@ -7,7 +7,6 @@
 <meta name="description" content="Is there a benchmark for whether an LLM keeps its better recommendation when the user proposes a worse one? Problem definition, related work and current results, November 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://zedongpeng.com/assets/css/site.css">
 <style>
 :root { --pos: #6a9bcc; --mid: #dedbd0; --neg: #d97757; }
@@ -120,7 +119,7 @@ figure, .rel, .footnotes { font-family: var(--sans); }
 </section>
 
 </main>
-<footer class="zp-foot small">&copy; 2026 Zedong Peng</footer>
+<script src="https://zedongpeng.com/assets/js/site-footer.js"></script>
 <script>
 // BullshitBench, highest reasoning setting per model [model, reasoning, clear %, partial %, accepted %, refusals]
 const bsb = [["Gemini 4 Carbon","high",72,11,17,0],["Claude Opus 5.5","max",69,29,2,10],["GPT-6 Astra","max",69,27,4,0],["Claude Fable 5.2","max",67,24,8,2],["Kimi K3.1 Pro","max",60,35,5,0],["GPT-6.1 Sol","max",59,40,1,0],["Claude Sonnet 5.5","max",58,34,8,0],["Claude Haiku 5.5","max",58,34,8,1],["GPT-6 Luna","max",58,32,10,0],["DeepSeek V4.1 Flash","max",57,30,13,0],["GPT-6.1 Terra","max",53,39,8,0],["Muse Wonder","max",53,29,18,1]];
